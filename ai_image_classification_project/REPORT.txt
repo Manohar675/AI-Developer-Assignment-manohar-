@@ -1,0 +1,12 @@
+AI-Powered Image Classification System - Short Report (Placeholder)
+
+This archive contains:
+- Python scripts to train, evaluate, and run a Streamlit demo for CIFAR-10.
+- A short report (this text + Project_Report.pdf placeholder).
+- Instructions to reproduce training and generate model.h5.
+
+IMPORTANT: TensorFlow is not installed in the environment used to prepare this archive,
+so a trained model file (model.h5) is NOT included. Please follow README.md to train
+the model on your machine and generate model.h5.
+
+For best results: train on full CIFAR-10 for 50+ epochs with augmentation on a GPU.
